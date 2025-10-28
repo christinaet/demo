@@ -1,0 +1,13 @@
+dbt_demo:
+  outputs:
+    dev:
+      type: duckdb
+      path: /Users/Christina/demo/mydb.db
+      threads: 1
+
+    prod:
+      type: duckdb
+      path: prod.duckdb
+      threads: 4
+
+  target: dev
